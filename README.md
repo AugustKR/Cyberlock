@@ -1,4 +1,4 @@
-CyberLock: Gamified Cybersecurity Awareness Platform
+CyberLock: Gamified Cybersecurity Awareness Platform (University project)
 
 CyberLock is a full-stack web application designed to enhance cybersecurity awareness through gamified and interactive learning experiences. The platform transforms traditional security training into an engaging environment combining quizzes, flashcards, phishing simulations, and a real-time multiplayer quiz mode.
 
