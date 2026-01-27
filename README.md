@@ -24,7 +24,7 @@ Real-time multiplayer using Firebase
 
 Secure backend and progress analytics dashboard
 
-Fully deployable prototype hosted on Vercel
+Fully deployable prototype hosted on Vercel and can be accessed here: https://cyberlock.vercel.app/
 
 Tech Stack:
 Express.js · Node.js · MongoDB Atlas · Firebase · OpenAI API · HTML · CSS · JavaScript · Vercel
