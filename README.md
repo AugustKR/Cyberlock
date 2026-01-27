@@ -1,101 +1,23 @@
-# 🎮 Pixel Quiz
+yberLock: Gamified Cybersecurity Awareness Platform
 
-Pixel Quiz is a web-based multiplayer quiz platform built with Next.js, Firebase, and MongoDB.  
-It provides multiple study modes including quizzes, flashcards, and tests, allowing users to learn individually or compete with others in real time.
+Description (for GitHub and CV):
+CyberLock is a web-based learning platform designed to improve cybersecurity awareness through gamified, interactive learning experiences. Developed as part of a university software engineering project, the platform combines technical functionality with user-centered design to make digital safety education engaging and accessible.
 
-The project focuses on combining **gamification**, **collaborative learning**, and **modern web technologies** into a single interactive study system.
+Built with Express.js, MongoDB Atlas, Firebase, and the OpenAI API, CyberLock enables users to learn about cyber threats through four learning modes — Flashcards, Knowledge Tests, a Phishing Simulator, and a real-time Multiplayer Quiz. An integrated AI chatbot provides personalized guidance and explanations, while a progress dashboard tracks individual achievements.
 
----
+The platform is deployed on Vercel and demonstrates full-stack integration, real-time data synchronization, and an emphasis on applied learning design.
 
-## 🚀 Features
+Key Features:
 
-- 🧠 **Multiple Study Modes**
-  - Quiz mode
-  - Flashcard mode
-  - Test / assessment mode
+Gamified cybersecurity training for small organizations and individuals
 
-- 👥 **Real-Time Multiplayer**
-  - Create and join quiz rooms
-  - Host-controlled game flow
-  - Live question progression and results
+Real-time multiplayer mode using Firebase Realtime Database
 
-- 🗂️ **Category-Based Questions**
-  - Dynamic quiz categories
-  - API-driven question retrieval
+AI-powered chatbot for contextual learning assistance (OpenAI API)
 
-- 📊 **Leaderboard & Results**
-  - Score tracking
-  - Post-game result summary
+Secure authentication and progress tracking via MongoDB Atlas
 
-- 🔐 **Backend Integration**
-  - Firebase for real-time functionality
-  - MongoDB for persistent data storage
+Fully deployable prototype hosted on Vercel
 
----
-
-## 🛠️ Technologies Used
-
-- Next.js (App Router)
-- React
-- TypeScript
-- Firebase
-- MongoDB
-- Tailwind CSS
-
----
-
-## 📁 Project Structure
-
-```text
-.
-├── app/
-│   ├── api/
-│   │   ├── categories/
-│   │   │   └── route.ts
-│   │   └── questions/
-│   │       ├── route.ts
-│   │       └── [category]/
-│   │           └── route.ts
-│   │
-│   ├── quiz/
-│   │   └── page.tsx
-│   ├── flashcard/
-│   │   └── page.tsx
-│   ├── test/
-│   │   └── page.tsx
-│   ├── multiplayer/
-│   │   └── page.tsx
-│   ├── forum/
-│   │   └── page.tsx
-│   │
-│   ├── layout.tsx
-│   ├── page.tsx
-│   └── globals.css
-│
-├── components/
-│   ├── CategoryButton.tsx
-│   ├── FlashcardScreen.tsx
-│   ├── ForumScreen.tsx
-│   ├── Leaderboard.tsx
-│   ├── MultiplayerDemo.tsx
-│   ├── NavBar.tsx
-│   ├── QuizScreen.tsx
-│   ├── TestResultsScreen.tsx
-│   └── TestScreen.tsx
-│
-├── context/
-│   └── StudyContext.tsx
-│
-├── hooks/
-│   └── useMultiplayer.ts
-│
-├── lib/
-│   ├── firebase.ts
-│   ├── mongodb.ts
-│   └── utils.ts
-│
-├── types/
-│   ├── index.ts
-│   └── multiplayer.ts
-│
-└── README.md
+Tech Stack:
+Express.js · Node.js · MongoDB Atlas · Firebase · OpenAI API · HTML · CSS · JavaScript · Vercel
