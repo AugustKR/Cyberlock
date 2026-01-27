@@ -1,21 +1,28 @@
 CyberLock: Gamified Cybersecurity Awareness Platform
 
-Description (for GitHub and CV):
-CyberLock is a web-based learning platform designed to improve cybersecurity awareness through gamified, interactive learning experiences. Developed as part of a university software engineering project, the platform combines technical functionality with user-centered design to make digital safety education engaging and accessible.
+CyberLock is a full-stack web application designed to enhance cybersecurity awareness through gamified and interactive learning experiences. The platform transforms traditional security training into an engaging environment combining quizzes, flashcards, phishing simulations, and a real-time multiplayer quiz mode.
 
-Built with Express.js, MongoDB Atlas, Firebase, and the OpenAI API, CyberLock enables users to learn about cyber threats through four learning modes — Flashcards, Knowledge Tests, a Phishing Simulator, and a real-time Multiplayer Quiz. An integrated AI chatbot provides personalized guidance and explanations, while a progress dashboard tracks individual achievements.
+Developed with Express.js, MongoDB Atlas, Firebase, and the OpenAI API, CyberLock integrates an AI chatbot for on-demand assistance and a personalized dashboard for tracking user progress.
 
-The platform is deployed on Vercel and demonstrates full-stack integration, real-time data synchronization, and an emphasis on applied learning design.
+My Responsibilities:
+
+Designed and implemented the AI-powered chatbot using the OpenAI API via Node.js endpoints.
+
+Developed the user authentication and backend logic with Express.js and MongoDB Atlas, including secure login and JWT-based session handling.
+
+Built the user dashboard and progress-tracking system, ensuring real-time data synchronization and leaderboard functionality.
+
+Contributed to deployment and integration of the full system on Vercel and Firebase Realtime Database.
 
 Key Features:
 
-Gamified cybersecurity training for small organizations and individuals
+AI chatbot for real-time cybersecurity guidance
 
-Real-time multiplayer mode using Firebase Realtime Database
+Gamified learning across multiple modes (quiz, flashcards, phishing simulator, multiplayer)
 
-AI-powered chatbot for contextual learning assistance (OpenAI API)
+Real-time multiplayer using Firebase
 
-Secure authentication and progress tracking via MongoDB Atlas
+Secure backend and progress analytics dashboard
 
 Fully deployable prototype hosted on Vercel
 
